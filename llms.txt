@@ -1,5 +1,16 @@
-# Template availability changed
+# Education · Three solutions · MotionGit .motion
 
-This template is currently unavailable as a free public template. Check [MotionGit](https://motiongit.com/@adunext/industry-education-three-solutions) for its current status and license.
+Template and full package: https://motiongit.com/@adunext/industry-education-three-solutions
+Version: 1.0.7
+Demo available. Check the official page for current download availability.
 
-[.motion specification](https://motiongit.com/spec)
+Declared runtime profile: adudir.generator/1.
+Editable inputs are mapped through the template parameter schema and preset to its existing animation project.
+The declared duration policy follows the current voiceover; the package plan determines final timing rather than the demo length.
+
+Use this .motion template with my content. Obtain the package from https://motiongit.com/@adunext/industry-education-three-solutions, extract or load it as documented, read the included README and referenced guide, reuse my working environment, and follow the package workflow to show an actual preview.
+
+- [Template documentation](README.md)
+- [Chinese documentation](README.zh-CN.md)
+- [Production reference](ASSISTANT.md)
+- [Format](https://motiongit.com/spec)
